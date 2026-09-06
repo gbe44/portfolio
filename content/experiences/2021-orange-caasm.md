@@ -14,7 +14,7 @@ cv_points:
   - Architecture microservices (10+ conteneurs, 3 bases de données) avec un backend Python (Flask, FastAPI, Celery) et un frontend React
   - Inventaire centralisé (150k+ actifs) via l'intégration de 5 API tierces (Netbox et autres inventaires internes)
   - Collecte asynchrone de différentes sources de données et de scanners de vulnérabilités event-driven
-  - // Conception et mise en œuvre de pipelines CI/CD avec déploiement des images vers Artifactory
+  - Conception et mise en œuvre de pipelines CI/CD avec déploiement des images vers Artifactory
   - ! 70 jours/an économisés pour le responsable du VOC, couverture de scan continue et réduction significative des vulnérabilités
 cv_show_description: true
 ---
