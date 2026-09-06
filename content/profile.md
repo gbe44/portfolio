@@ -6,6 +6,7 @@ location: Nantes, France
 email_user: contact.guillaume.berthelot
 email_domain: gmail.com
 linkedin: https://www.linkedin.com/in/guillaumeberthelot/
+portfolio: https://gbe44.github.io/portfolio/
 cv_skill_groups:
   - Langages et Frameworks | Python, Flask, FastAPI, React, Javascript
   - Sécurité | Secure SDLC, OWASP Top 10, Gestion des Vulnérabilités, Tenable.sc, TestSSL
