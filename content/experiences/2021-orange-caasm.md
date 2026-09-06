@@ -7,14 +7,16 @@ location: Rennes (remote)
 tags: Full-stack, Python, Flask, FastAPI, Celery, React, MySQL, Docker, Redis, Microservices, API REST, Event-driven, Traitement Asynchrone, Tenable.sc, TestSSL, CI/CD, Artifactory, Sys Admin Linux, Secure SDLC, OWASP Top 10, RGPD, Threat Intelligence, Gestion des vulnérabilités
 summary: Référent technique d'un outil de cartographie de la surface d'attaque cyber : plus de 150 000 actifs inventoriés et une couverture de scan continue, orchestrée par événements.
 cv: true
+short_description: Chaque semaine, le responsable du VOC et ses équipes traitaient manuellement des centaines de scans, à partir d'inventaires d'équipements tenus dans des fichiers. Leur besoin était d'automatiser l'ensemble du processus afin de gagner du temps, d'augmenter la pertinence des inventaires et la fréquence des scans. Mon rôle consistait en la compréhension de leur métier et la création d'un outil répondant parfaitement à leur besoin.
 cv_points:
   - Référent technique du projet et de son architecture
   - Collaboration étroite avec le responsable VOC pour le recueil des besoins, la conception de l'outil et les démonstrations
   - Architecture microservices (10+ conteneurs, 3 bases de données) avec un backend Python (Flask, FastAPI, Celery) et un frontend React
   - Inventaire centralisé (150k+ actifs) via l'intégration de 5 API tierces (Netbox et autres inventaires internes)
   - Collecte asynchrone de différentes sources de données et de scanners de vulnérabilités event-driven
-  - Conception et mise en œuvre de pipelines CI/CD avec déploiement des images vers Artifactory
-  - ! 70 jours/an économisés pour l'utilisateur principal, orchestration continue des scanners sur 150 000+ actifs et réduction significative des vulnérabilités
+  - // Conception et mise en œuvre de pipelines CI/CD avec déploiement des images vers Artifactory
+  - ! 70 jours/an économisés pour le responsable du VOC, couverture de scan continue et réduction significative des vulnérabilités
+cv_show_description: true
 ---
 
 Quatre ans comme **référent technique d'un outil de Cyber Asset Attack Surface Management** : cartographier l'ensemble des actifs exposés, croiser les sources d'inventaire et orchestrer les scanners de vulnérabilités pour donner au VOC une vision consolidée de la surface d'attaque.

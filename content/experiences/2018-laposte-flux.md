@@ -7,11 +7,13 @@ location: Econocom - Nantes
 tags: Python, Flask, Angular, Docker, API REST, Agile, CI/CD, Sys Admin Linux, Secure SDLC, OWASP Top 10, MySQL
 summary: Responsable du backend et lead d'une équipe de 4 développeurs ; migration complète d'une application PHP vers une stack Python/Angular.
 cv: true
+short_description: La migration de cette plateforme de flux réseau en Python avait deux objectifs majeurs : diminuer le temps de génération d'un script de traitement d'un fichier de configuration réseau et augmenter la qualité du code pour stabiliser les livraisons. J'ai concentré mes premiers efforts sur l'algorithme de génération optimisé afin de fournir au métier un outil fonctionnel rapidement. Puis j'ai travaillé à l'architecture logicielle du reste de la solution pour répondre à leur second besoin plus global à l'outil.
 cv_points:
   - Responsable du backend, du déploiement et lead d'équipe (4 développeurs)
   - Migration complète d'une application PHP existante vers une stack Python/Angular
   - Méthodologie agile, mentorat technique, revue de code et accompagnement de l'équipe de développement
   - ! Optimisation d'un traitement de fichiers, réduction du temps d'exécution de 25 minutes à moins d'1 seconde
+cv_show_description: true
 ---
 
 Responsable du backend et du déploiement d'une plateforme de gestion des flux réseau pour La Poste, avec le lead d'une **équipe de 4 développeurs** : méthodologie agile, mentorat technique, revues de code et accompagnement au quotidien.
