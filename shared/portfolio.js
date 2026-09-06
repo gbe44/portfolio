@@ -24,8 +24,9 @@
 
   /* Listes écrites sur une ligne, séparées par des virgules. */
   var LIST_KEYS = { tags: true, skills: true };
-  /* Vrai / faux : `cv: true` fait entrer un document dans le CV PDF. */
-  var BOOL_KEYS = { cv: true };
+  /* Vrai / faux : `cv: true` fait entrer un document dans le CV PDF ;
+     `cv_show_description: false` coupe la short_description dans le CV. */
+  var BOOL_KEYS = { cv: true, cv_show_description: true };
 
   function parseFrontmatter(text) {
     var meta = {};

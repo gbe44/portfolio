@@ -83,14 +83,22 @@
         out += '<div class="xp-sub"><span class="xp-org">' + esc(m.org || '') + '</span>' +
           (m.location ? '<span class="xp-where">' + esc(m.location) + '</span>' : '') + '</div>';
       }
-      if (points.length) {
-        out += '<ul>' + points.map(function (pt) {
+      /* Description courte débrayable (`cv_show_description: false`) et
+         points débrayables un par un : une puce préfixée « // » reste dans
+         le fichier mais n'entre pas dans le CV. */
+      var showDesc = m.short_description && m.cv_show_description !== false;
+      var shownPoints = points.filter(function (pt) { return !/^\/\/\s*/.test(pt); });
+      if (showDesc) {
+        out += '<p class="xp-desc">' + esc(m.short_description) + '</p>';
+      }
+      if (shownPoints.length) {
+        out += '<ul>' + shownPoints.map(function (pt) {
           var strong = /^!\s+/.test(pt);
           return '<li' + (strong ? ' class="accent"' : '') + '>' +
             esc(pt.replace(/^!\s+/, '')) + '</li>';
         }).join('') + '</ul>';
-      } else if (m.summary) {
-        /* pas de points (« Autres expériences ») → la ligne de résumé seule */
+      } else if (!showDesc && m.summary) {
+        /* ni points ni description (« Autres expériences ») → le résumé seul */
         out += '<p class="xp-summary">' + esc(m.summary) + '</p>';
       }
       return out + '</article>';

@@ -146,9 +146,11 @@ title: Développeur Senior
 org: Bessé
 period: Aout 2025 — Maintenant
 cv: true                        # ← sans ce champ, l'expérience reste sur le site
+short_description: Une phrase de contexte, affichée entre l'employeur et les puces.
 cv_points:                      #    mais n'apparaît pas dans le CV
   - Premier fait marquant, chiffré si possible.
-  - Deuxième fait marquant.
+  - // Point gardé dans le fichier mais masqué dans le CV (préfixe « // »)
+cv_show_description: false      # ← facultatif : false coupe la description du CV
 ---
 
 Le paragraphe de prose reste ici : il s'affiche sur le site, pas dans le CV.
@@ -159,6 +161,12 @@ Le paragraphe de prose reste ici : il s'affiche sur le site, pas dans le CV.
 - **`cv_points`** est la liste de puces de l'expérience. Elle s'affiche sur le site
   exactement comme avant (elle était dans le corps Markdown), mais le générateur de
   CV sait la trouver. **Seuls ces points** vont dans le PDF, pas la prose.
+- **`short_description`** est une phrase de contexte affichée dans le CV entre la
+  ligne employeur et les puces ; **`cv_show_description: false`** la coupe du PDF
+  sans la retirer du fichier.
+- Préfixer une puce de **`//`** la masque dans le CV tout en la gardant dans le
+  fichier — chaque point se débraye ainsi individuellement, pratique pour ajuster
+  une variante courte ou détaillée.
 - Les **projets personnels** n'apparaissent dans le CV que par leur nom, en une
   ligne. `cv: false` sur un projet l'en écarte.
 - L'ordre est celui de `manifest.json`, comme sur le site.

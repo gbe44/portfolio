@@ -92,6 +92,7 @@ a { color: var(--accent); text-decoration: none; }
 .xp-sub .xp-org { margin: 0; }
 .xp-sub .xp-where { margin: 0; white-space: nowrap; }
 .xp-summary { margin: 0.1em 0 0; font-size: 0.95em; }
+.xp-desc { margin: 0.12em 0 0.18em; font-size: 0.95em; font-style: italic; color: var(--soft); }
 
 /* Puces : petits carrés ambrés dans le flux du texte. Surtout pas de
    position:absolute/relative ici : Chrome peindrait les éléments positionnés
