@@ -16,7 +16,7 @@ cv_points:
   - Collecte asynchrone de différentes sources de données et de scanners de vulnérabilités event-driven
   - Conception et mise en œuvre de pipelines CI/CD avec déploiement des images vers Artifactory
   - ! 70 jours/an économisés pour le responsable du VOC, couverture de scan continue et réduction significative des vulnérabilités
-cv_show_description: true
+cv_show_description: false
 ---
 
 Quatre ans comme **référent technique d'un outil de Cyber Asset Attack Surface Management** : cartographier l'ensemble des actifs exposés, croiser les sources d'inventaire et orchestrer les scanners de vulnérabilités pour donner au VOC une vision consolidée de la surface d'attaque.

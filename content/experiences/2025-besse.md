@@ -13,7 +13,7 @@ cv_points:
   - Amélioration continue de l'ERP interne (Python) pour la gestion des dossiers d'assurance et de la facturation
   - Automatisation de l'anonymisation des données sensibles (conformité RGPD)
   - Industrialisation des déploiements (Docker, pipelines CI/CD)
-cv_show_description: true
+cv_show_description: false
 ---
 
 Mission au sein des équipes IT d'un courtier en assurance à la personne. Je développe et maintiens les traitements Python qui automatisent la gestion des **Déclarations Sociales Nominatives**, et je fais évoluer l'**ERP interne** qui porte la gestion des dossiers d'assurance et la facturation.
