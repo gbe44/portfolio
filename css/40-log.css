@@ -40,6 +40,8 @@
 .log-entry h3 { margin: 0; font-size: 1.15rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text); }
 .operator { margin: 0 0 0.15rem; color: var(--amber); font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; }
 .loc-line { margin: 0 0 0.9rem; color: var(--muted); font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; }
+/* Mission sans localisation : le récit garde le même écart sous l'en-tête. */
+.operator + .doc { margin-top: 0.9rem; }
 .lead { color: var(--muted); font-style: italic; margin: 0 0 0.9rem; }
 
 .modules { list-style: none; margin: 1rem 0 0; padding: 0.8rem 0 0; border-top: 1px dashed var(--line-soft); display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; }

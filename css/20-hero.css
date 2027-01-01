@@ -30,15 +30,19 @@
 }
 .tagline { margin: 0 0 1.8rem; max-width: 42rem; color: var(--text); font-size: 1rem; }
 
+/* Flex plutôt que grille : les tuiles de la dernière rangée s'étirent pour
+   la remplir, donc jamais de case vide quand leur nombre ne tombe pas juste
+   (5 tuiles sur 2 colonnes en mobile). */
 .telemetry {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 1px;
   background: var(--line);
   border: 1px solid var(--line);
   margin-bottom: 1.8rem;
 }
 .tele {
+  flex: 1 1 140px;
   background: var(--panel-2);
   padding: 0.7rem 0.9rem;
   display: flex;
