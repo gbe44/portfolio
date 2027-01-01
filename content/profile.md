@@ -22,7 +22,7 @@ site_skill_groups:
   - Bases de données | MySQL, PostgreSQL, Redis
   - IA & Explorations | IA, LLM, Agents, Game design, Crypto
 availability: Disponible pour de nouvelles missions
-years: 8
+years: 9
 ---
 
 Ingénieur logiciel basé à Nantes, spécialisé en **backend Python** et **sécurité applicative**. Depuis 2018, j'interviens sur des produits à forte composante métier (infrastructure et réseau, cybersécurité, assurance), du **cadrage technique** à la **mise en production**.
