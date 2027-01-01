@@ -183,7 +183,7 @@ La génération du PDF elle-même tourne dans la GitHub Action. Pour la lancer �
 main il faut Chrome et Puppeteer :
 
 ```bash
-npm install --no-save puppeteer     # une fois
+npm run setup                       # une fois
 ./serve.sh &                        # le rendu se fait sur le site servi
 node tools/make-cv.mjs http://127.0.0.1:8000
 ```

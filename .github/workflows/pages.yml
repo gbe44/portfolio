@@ -26,10 +26,13 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
 
-      - name: Installer Puppeteer
-        run: npm install --no-save puppeteer@23
+      # Versions exactes de package-lock.json, puis Chrome dans une commande à
+      # part : le script d'installation de Puppeteer tait les échecs de
+      # téléchargement, celle-ci fait échouer l'étape.
+      - name: Installer Puppeteer et Chrome
+        run: npm run setup
 
       # Serveur et génération dans la même étape : un processus lancé en fond
       # ne survit pas de façon fiable d'une étape à l'autre.

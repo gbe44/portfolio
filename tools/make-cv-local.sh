@@ -12,10 +12,13 @@ PORT="${1:-8123}"
 command -v node >/dev/null || { echo "✗ node est requis" >&2; exit 1; }
 command -v python3 >/dev/null || { echo "✗ python3 est requis" >&2; exit 1; }
 
-# Puppeteer local, installé au premier lancement seulement.
-if [ ! -d node_modules/puppeteer ]; then
-  echo "▸ Installation de puppeteer (premier lancement uniquement)…"
-  npm install --no-save puppeteer@23
+# Dépendances locales aux versions de package-lock.json, comme en ligne :
+# installées au premier lancement, puis quand ce fichier change.
+if [ ! node_modules/.package-lock.json -nt package-lock.json ]; then
+  command -v unzip >/dev/null || { echo "✗ unzip est requis pour installer Chrome : sudo apt-get install -y unzip" >&2; exit 1; }
+  echo "▸ Installation de puppeteer et de Chrome…"
+  # en cas d'échec, on retire le témoin pour réessayer au prochain lancement
+  npm run setup || { rm -f node_modules/.package-lock.json; exit 1; }
 fi
 
 python3 dev-server.py "$PORT" >/dev/null 2>&1 &
